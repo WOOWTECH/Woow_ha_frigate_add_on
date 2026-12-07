@@ -1,6 +1,6 @@
-last_sync: 2026-12-06T12:09:55Z
+last_sync: 2026-12-07T13:46:59Z
 upstream_url: https://github.com/blakeblackshear/frigate-hass-addons
 upstream_branch: main
-upstream_commit: c8f95c1df37195c59f25379bc1edcd86c1f75b80
+upstream_commit: 0802d525253eebbb20789b5966ab3b9cac60bf5c
 mirror_image_prefix: ghcr.io/woowtech/ha-mirror-
 keep_subdirs: frigate LICENSE
